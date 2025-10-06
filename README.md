@@ -97,4 +97,4 @@ MIT
 
 ## Acknowledgements
 
-Thanks to the original test notes and measurements that inspired this build. fileciteturn0file0
+Thanks to the original test notes and measurements that inspired this build. 
