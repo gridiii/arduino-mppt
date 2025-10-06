@@ -2,7 +2,7 @@
 
 A compact Arduino project that **tracks the sun by scanning the servo angle** and locking onto the position that maximizes the **panel voltage** (a simple MPPT-like approach suitable for a small 3 V / 0.3 W panel). The firmware periodically re‑checks performance and re‑searches when the harvested voltage drops below a threshold.
 
-> Specs, wiring, and example data are informed by the attached project notes. fileciteturn0file0
+> Specs, wiring, and example data are informed by the attached project notes. 
 
 ---
 
@@ -35,7 +35,7 @@ A compact Arduino project that **tracks the sun by scanning the servo angle** an
 - Servo **V+** → external **5 V**  
 - **100 µF** cap between **5 V** and **GND**
 
-> With a 3 V panel you typically **do not need a voltage divider** for `A0` on 5 V Arduinos. Confirm with a DMM that open‑circuit voltage stays ≤5 V. fileciteturn0file0
+> With a 3 V panel you typically **do not need a voltage divider** for `A0` on 5 V Arduinos. Confirm with a DMM that open‑circuit voltage stays ≤5 V.
 
 ---
 
@@ -77,7 +77,7 @@ A small excerpt from measurements (illumination ≈ 1000 lux):
 | 178 | 1.38 | 138 |
 | 180 | 1.45 | 145 |
 
-> See `results.csv` and `RESULTS.md` for full context and quick energy math derived from the notes. fileciteturn0file0
+> See `results.csv` and `RESULTS.md` for full context and quick energy math derived from the notes.
 
 ---
 
