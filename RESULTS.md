@@ -2,7 +2,7 @@
 
 This repository includes a sample `results.csv` with a short excerpt of measured points taken at ~1000 lux. Values are illustrative for the tracker behavior.
 
-> Source notes for specs and excerpts. fileciteturn0file0
+> Source notes for specs and excerpts.
 
 ## Excerpt
 
@@ -24,6 +24,6 @@ Raw CSV: see [`results.csv`](./results.csv).
 - Harvested energy: `0.28 W × 8 h = 2.24 Wh`  
 
 Servo overhead (example): `0.05 A × 5 V × 1 h = 0.25 Wh`  
-**Net surplus ≈ 1.99 Wh** (illustrative). fileciteturn0file0
+**Net surplus ≈ 1.99 Wh** (illustrative). 
 
 _Last updated: 2025-10-06T12:17:25Z_
